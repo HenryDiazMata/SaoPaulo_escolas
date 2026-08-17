@@ -1,0 +1,47 @@
+[
+  {
+    "id": 101,
+    "nomasc": "EMEF DESEMBARGADOR AMORIM LIMA",
+    "tp_escola": "MUNICIPAL",
+    "dstrt": "BUTANTÃ",
+    "st_destaque": true,
+    "qtd_alun": 820,
+    "ds_infra_resumida": "Escola com amplo laboratório de informática atualizado, quadra poliesportiva coberta com iluminação noturna, biblioteca comunitária integrada e total acessibilidade para alunos com mobilidade reduzida."
+  },
+  {
+    "id": 102,
+    "nomasc": "COL BANDEIRANTES",
+    "tp_escola": "PARTICULAR",
+    "dstrt": "VILA MARIANA",
+    "st_destaque": true,
+    "qtd_alun": 2400,
+    "ds_infra_resumida": "Infraestrutura completa focada em tecnologia avançada, quadras cobertas, laboratórios de química e física avançados, auditório e acesso adaptado."
+  },
+  {
+    "id": 103,
+    "nomasc": "EE MARIA JOSE",
+    "tp_escola": "ESTADUAL",
+    "dstrt": "BELA VISTA",
+    "st_destaque": false,
+    "qtd_alun": 650,
+    "ds_infra_resumida": "Possui sala de informática com acesso à internet e rampa de acessibilidade."
+  },
+  {
+    "id": 104,
+    "nomasc": "EMEF INFANTE DOM HENRIQUE",
+    "tp_escola": "MUNICIPAL",
+    "dstrt": "PARI",
+    "st_destaque": false,
+    "qtd_alun": 510,
+    "ds_infra_resumida": "Quadra coberta, biblioteca infantil e pátio descoberto para atividades ao ar livre de lazer e convivência dos estudantes do fundamental."
+  },
+  {
+    "id": 105,
+    "nomasc": "COL SANTA CRUZ",
+    "tp_escola": "PARTICULAR",
+    "dstrt": "ALTO DE PINHEIROS",
+    "st_destaque": true,
+    "qtd_alun": 3100,
+    "ds_infra_resumida": "Campus com vasta área verde, parque aquático, diversos ginásios esportivos e laboratórios de última geração para desenvolvimento tecnológico de seus estudantes."
+  }
+]
